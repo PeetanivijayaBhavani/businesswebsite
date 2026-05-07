@@ -1,0 +1,210 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@100..900&display=swap');
+
+:root {
+  --royal-violet: #6A0DAD;
+  --orchid-violet: #D8BFD8; /* Thistle/Soft Lavender */
+  --gold-metallic: #D4AF37;
+  --lavender-white: #FCFAFF;
+  --charcoal: #333333;
+  --glass-bg: rgba(255, 255, 255, 0.8);
+  --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--lavender-white);
+  color: var(--charcoal);
+  overflow-x: hidden;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+h1, h2, h3, h4, h5, h6, .display-font {
+  font-family: 'Playfair Display', serif;
+  font-weight: 600;
+  letter-spacing: -0.5px;
+}
+
+.text-gold {
+  color: var(--gold-metallic) !important;
+}
+
+.bg-violet-gradient {
+  background: linear-gradient(135deg, var(--royal-violet), var(--orchid-violet)) !important;
+}
+
+.bg-gold {
+  background-color: var(--gold-metallic) !important;
+  color: var(--royal-violet) !important;
+}
+
+.btn-premium {
+  background: linear-gradient(135deg, var(--royal-violet), var(--orchid-violet));
+  color: white;
+  border: 1px solid var(--gold-metallic);
+  padding: 14px 34px;
+  border-radius: 50px; /* Rounder for modern feel */
+  transition: var(--transition);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 600;
+  box-shadow: 0 10px 20px rgba(75, 0, 130, 0.2);
+}
+
+.btn-premium:hover {
+  background: var(--gold-metallic);
+  color: var(--royal-violet);
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(255, 215, 0, 0.3);
+}
+
+.btn-outline-maroon {
+  color: var(--primary-emerald);
+  border: 1px solid var(--primary-emerald);
+  border-radius: 0;
+}
+
+.btn-outline-maroon:hover {
+  background-color: var(--primary-emerald);
+  color: var(--ivory-white);
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Luxury Card Effect */
+.bangle-card {
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+  transition: var(--transition);
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.02);
+}
+
+.bangle-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(128, 0, 0, 0.08);
+}
+
+.bangle-card .card-overlay {
+  background: rgba(128, 0, 0, 0.4);
+  transition: opacity 0.4s ease;
+}
+
+.bangle-card:hover .card-overlay {
+  opacity: 1 !important;
+}
+
+/* Buttons */
+.btn-maroon {
+  background-color: var(--primary-maroon);
+  color: white;
+  border: 1px solid var(--primary-maroon);
+}
+
+.btn-outline-gold {
+  color: var(--primary-gold);
+  border: 1px solid var(--primary-gold);
+}
+
+.btn-outline-gold:hover {
+  background-color: var(--primary-gold);
+  color: white;
+}
+
+/* Footer Refinement */
+footer {
+  background: linear-gradient(135deg, #1A0033 0%, #2D0054 100%) !important;
+  color: var(--lavender-white) !important;
+  padding: 80px 0 40px;
+  border-top: 2px solid var(--gold-metallic);
+}
+
+footer .text-muted {
+  color: #888 !important;
+}
+
+footer h6 {
+  color: var(--primary-gold);
+  letter-spacing: 2px;
+  font-size: 0.75rem;
+}
+
+.hover-gold:hover {
+  color: var(--primary-gold) !important;
+  transform: translateX(3px);
+}
+
+/* Category Buttons */
+.btn-maroon {
+  background-color: var(--primary-emerald);
+  color: var(--ivory-white);
+  border: 1px solid var(--primary-emerald);
+}
+
+.section-padding {
+  padding: 100px 0;
+}
+
+/* Highlight Section */
+.highlight-section {
+  z-index: 1;
+}
+
+.ls-2 {
+  letter-spacing: 2px;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Scroll Snap/Smoothness */
+html {
+  scroll-behavior: smooth;
+}
